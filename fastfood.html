@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding:0px;
+            margin:0px;
+            box-sizing: border-box;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .top-nav{
+            background-color:black;
+            color:white;
+            border:10px solid black;
+            display:flex;
+            justify-content: space-evenly;
+            align-items:center;
+            text-decoration:none;
+        }
+        #left,#right{
+            width:50%;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        #right{
+            display:flex;
+            justify-content: space-evenly;
+        }
+        #first{
+            background-color:lightgray;
+            height:300px;
+        } 
+        #first button{
+           border-radius: 25px;
+           background-color:black;
+           color:white;
+
+        }
+        button:hover{
+            background-color:orange;
+        }
+       .img-container{
+        display:flex;
+        justify-content: space-evenly;
+        align-items: center;
+        border-radius:20px;
+       }
+       .img-container img{
+        width:300px;
+        height:280px;
+        border-radius:20px;
+        object-fit:cover;
+       }
+       .img-container img {
+          transition: 0.3s;
+       }
+       .img-container img:hover {
+           transform: scale(1.05);
+        }
+       .bottom-nav{
+         background-color:orangered;
+       }
+       .review{
+         border:2spx solid black;
+         display:flex;
+         justify-content:space-evenly;
+         align-items:center;
+       }
+       .card {
+          background-color: white;
+          height: 200px;
+          width: 250px;
+          padding: 20px;
+          border-radius: 15px;
+          text-align: center;
+          box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+        .card h3 {
+          color: orange;
+          margin-bottom: 10px;
+        }
+        .card {
+          transition: 0.3s;
+        }
+        .card:hover {
+          transform: translateY(-10px);
+        }
+        .stars {
+          color: orange;
+          margin: 5px 0 10px;
+          font-size: 18px;
+        }
+        .bottom-nav2{
+            background-color:lightgray;
+            color:black;
+        }
+        .subscribe-btn {
+            padding: 5px 5px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .subscribe-btn:hover {
+            background-color: orange;
+            cursor: pointer;
+        }
+        .footer {
+            background-color: black;
+            color: white;
+        }
+        .footer-container {
+            display: flex;
+            justify-content: space-evenly;
+            text-align: center;
+        }
+        .footer-box h3 {
+            margin-bottom: 10px;
+        }
+        .footer-box p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <div id="left"><a href="">Fast Food</a></div>
+        <div id="right">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Offers</a>
+            <a href="">Contact</a>
+        </div>
+    </nav>
+
+    <div id="first">
+     <center>
+        <br><br><br>
+      <h1>Welcome to Fast Food</h1>
+      <h3>Your one-stop to eat now!!</h3><br>
+      <button>Order Now</button>
+     </center>
+    </div>
+
+    <div id="images">
+        <center><h2>Dishes</h2></center><br><br><br>
+        <div class="img-container">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.hZ1hRf5xz-HKYkoEfiyWlQHaE8?pid=Api&P=0&h=180">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.kd0pg9kUbGujMLpGbhbssQHaE8?pid=Api&P=0&h=180">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.2ZXxekwiq_EhGzfIKYeGogHaE8?pid=Api&P=0&h=180">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.ZbDWHWxUq_JjTr6SpxZroQHaE8?pid=Api&P=0&h=180">
+        </div><br><br><br><br>
+        <center><h2>Today's Special</h2></center><br><br><br>
+        <div class="img-container">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.O5rFVUyON3NOd4zlCJ1lWgHaEK?pid=Api&P=0&h=180">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.N1fQ1ErO3u5ugqBjSpML3wHaFj?pid=Api&P=0&h=180">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.Q0oV94cgRcYermuEFhSp1wHaDt?pid=Api&P=0&h=180">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.PmaoKX9pULtbyketth1GJAHaEJ?pid=Api&P=0&h=180">
+        </div>
+    </div><br><br>
+
+    <nav class="bottom-nav">
+        <div id="source"><br><br>
+            <center>
+                <h2>Chinese Fast Food</h2>
+                <h3>We serve chinese deserts</h3><br><br>
+            </center>
+            
+        </div>
+    </nav>
+
+      <center><h2>Reviews</h2></center><br><br><br>
+    <div class="review">
+      <div class="card"> 
+        <h3>Rahul Sharma</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>The food was amazing and very tasty! Loved the biryani and fast delivery. Will definitely order again.</p>
+      </div>
+
+      <div class="card">
+        <h3>Anjali Verma</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>Great Chinese food and reasonable prices. Gobi Manchurian and crispy and fresh. Highly recommended!</p>
+      </div>
+
+      <div class="card">
+        <h3>Arjun Kumar</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Best fast food place in the area! Quality, taste, and services are top-notch. Totally worth it.</p>
+      </div>
+   </div><br><br><br>
+
+   <nav class="bottom-nav2">
+   <center>
+    <h2>Subscribe to Our Channel</h2>
+    <h4>Get updated about Dishes and Offers</h4>
+    <input type="email" placeholder="Enter your email" class="subscribe-input">
+    <button class="subscribe-btn">Subscribe</button><br><br>
+   </center>
+   </nav>
+    
+   <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Fast Food</h3>
+      <p>Special Dishes</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <p>Home</p>
+      <p>About</p>
+      <p>Offers</p>
+      <p>Contact</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: abc@gmail.com</p>
+      <p>Phone: 987469</p>
+      <p>Address: Bengaluru</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
